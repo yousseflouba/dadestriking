@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the Dades Valley with a local guide. Trekking tours and authentic Moroccan experiences.">
+  <title>Dades Triking | About</title>
+ <link rel="icon" href="images/1.png" type="image/jpg">
+
+  <meta name="description" content="Meet Youssef Louba, your local guide with 10 years of experience leading trekking adventures in Dades Valley and the Atlas Mountains. Learn more about Dades Triking.">
+<meta name="keywords" content="Dades Triking guide, Youssef Louba, trekking experience, Morocco local guide, hiking tours, Atlas Mountains, Dades Valley adventures">
+<title>About Us | Dades Triking</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; }
+
+    /* ===== Header ===== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    .logo img { height: 80px; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+      padding: 5px 10px;
+    }
+    nav ul li a:hover { color: #ffd166; }
+
+    .header-btn {
+      background: #ffd166;
+      color: #333;
+      padding: 8px 18px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .header-btn:hover { background: #ffb703; }
+
+    /* Hamburger Menu */
+    .menu-toggle { display: none; cursor: pointer; }
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: #fff;
+      margin: 5px 0;
+      transition: 0.3s;
+    }
+
+    @media(max-width:768px){
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: rgba(0,0,0,0.8);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 10px 0;
+      }
+      nav ul.show { display: flex; }
+      nav ul li { text-align: center; padding: 10px 0; }
+      .menu-toggle { display: block; }
+      .header-btn { margin-left: 0; margin-top: 5px; }
+    }
+
+    /* ===== About Section ===== */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 50px;
+      padding: 140px 10% 50px;
+    }
+    .about-text { flex:1 1 400px; }
+    .about-text h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    .about-text p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+      color: #555;
+    }
+    .about-image {
+      flex:1 1 400px;
+      min-height: 400px;
+      border-radius: 12px;
+      background: url('https://images.pexels.com/photos/66874/pexels-photo-66874.jpeg') center/cover no-repeat;
+    }
+
+.header-btn {
+        margin-left: 10px;
+      }
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #111;
+      color: #ddd;
+      padding: 50px 10%;
+      margin-top: 50px;
+    }
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: space-between;
+    }
+    .footer-section { flex:1 1 250px; }
+    .footer-section h3 { color:#ffd166; margin-bottom:15px; }
+    .footer-section p, .footer-section ul { line-height:1.8; }
+    .footer-section ul { list-style:none; padding-left:0; }
+    .footer-section ul li a { color:#ddd; transition:0.3s; }
+    .footer-section ul li a:hover { color:#ffd166; }
+    footer hr { border:0; border-top:1px solid #333; margin:30px 0; }
+    footer p.copy { text-align:center; font-size:0.9rem; color:#aaa; }
+
+    /* ===== Responsive ===== */
+    @media(max-width:1024px){
+      .about { padding:140px 5% 50px; gap:30px; }
+      .about-text h2 { font-size:2rem; }
+    }
+    @media(max-width:480px){
+      header { padding:10px 15px; }
+      .about-text h2 { font-size:1.7rem; }
+      .about-text p { font-size:1rem; }
+    }
+
+ /* ===== زر عائم دائم ===== */
+  .floating-buttons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 10000;
+  }
+  .floating-buttons a {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+  }
+  .floating-buttons a.whatsapp { background: #25D366; }
+  .floating-buttons a.email { background: #ffd166; color: #333; }
+  .floating-buttons a:hover { opacity: 0.85; }
+
+  @media(max-width:600px){
+    .booking-buttons a { display:block; margin-bottom:10px; }
+    .floating-buttons { flex-direction: row; bottom: 15px; right: 15px; }
+    .floating-buttons a { font-size: 0.85rem; padding: 10px 14px; }
+  }
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">
+      <img src="images/1.png" alt="Dades Triking Logo">
+    </div>
+    <nav>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <div></div><div></div><div></div>
+      </div>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="book.html" class="header-btn">BOOK NOW</a>
+    </nav>
+  </header>
+
+  <!-- ===== About Section ===== -->
+  <section class="about">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I am <strong>Ahmad BOUZIAN</strong>, a certified tour guide with over 27 years of experience in Moroccan tourism. I guide visitors through the rich cultural and geographical diversity of Morocco.</p>
+      <p>My goal is to provide professional, personalized tours that ensure a safe and unforgettable experience. From deserts to ancient cities, every journey is unique.</p>
+      <p>Tourism is a bridge for cultural exchange and connection. I strive to show the true beauty of Morocco in every tour.</p>
+      <p><strong>Email:</strong> <a href="mailto:dadestriking1@gmail.com">dadestriking1@gmail.com</a></p>
+      <p><strong>Phone:</strong> +212 6 77 52 86 27</p>
+    </div>
+    <div class="about-image"></div>
+  </section>
+
+<!-- ===== زر عائم دائم ===== -->
+<div class="floating-buttons">
+  <a href="https://wa.me/212718045496" target="_blank" class="whatsapp">WhatsApp</a>
+  <a href="mailto:dadestriking1@gmail.com" class="email">Email</a>
+</div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+  
+    <p class="copy">© 2025 Dades Triking. Designed by Youssef Louba.</p>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const nav = document.getElementById('nav-list');
+      nav.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

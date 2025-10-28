@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Booking Form</title>
+  <style>
+    /* إعدادات عامة للجسم والخلفية */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('images/book.jpg'); /* ضع مسار الصورة */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* طبقة شفافة فوق الخلفية */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.3); /* شفافية لجعل النص واضح */
+      z-index: -1;
+    }
+
+    /* تصميم النموذج */
+    form {
+      
+      padding: 30px 40px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+  
+
+    /* عنوان النموذج */
+    h2 {
+      color: #FFFFFF;
+      margin-bottom: 25px;
+    }
+
+    /* تسميات الحقول */
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: #FFFFFF;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    /* الحقول والقوائم */
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      color: #000000;
+      background-color: rgba(255,255,255,0.95);
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #009688;
+      box-shadow: 0 0 5px rgba(0,150,136,0.5);
+      outline: none;
+    }
+
+    /* نص placeholder */
+    input::placeholder, textarea::placeholder {
+      color: #666666;
+    }
+
+    /* مجموعة الهاتف */
+    .phone-group {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .phone-group input:first-child {
+      width: 30%;
+      text-align: center;
+    }
+
+    .phone-group input:last-child {
+      width: 70%;
+    }
+
+    /* الأزرار */
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #009688;
+      color: #fff;
+      font-size: 17px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 5px;
+    }
+
+    button:hover {
+      background-color: #00796b;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- الطبقة الشفافة -->
+  <div class="overlay"></div>
+
+  <form action="https://formsubmit.co/dadestriking1@gmail.com" method="POST">
+   
+
+    <h2>Book Your Adventure Now</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="Full Name" placeholder="Enter your full name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="Email" placeholder="example@email.com" required>
+
+    <label for="country">Country</label>
+    <input list="countries" id="country" name="Country" placeholder="Type your country" required>
+    <datalist id="countries">
+      <!-- قائمة كاملة لجميع الدول مع رموزها -->
+      <option value="Afghanistan" data-code="+93">
+      <option value="Albania" data-code="+355">
+      <option value="Algeria" data-code="+213">
+      <option value="Andorra" data-code="+376">
+      <option value="Angola" data-code="+244">
+      <option value="Antigua and Barbuda" data-code="+1-268">
+      <option value="Argentina" data-code="+54">
+      <option value="Armenia" data-code="+374">
+      <option value="Australia" data-code="+61">
+      <option value="Austria" data-code="+43">
+      <option value="Azerbaijan" data-code="+994">
+      <option value="Bahamas" data-code="+1-242">
+      <option value="Bahrain" data-code="+973">
+      <option value="Bangladesh" data-code="+880">
+      <option value="Barbados" data-code="+1-246">
+      <option value="Belarus" data-code="+375">
+      <option value="Belgium" data-code="+32">
+      <option value="Belize" data-code="+501">
+      <option value="Benin" data-code="+229">
+      <option value="Bhutan" data-code="+975">
+      <option value="Bolivia" data-code="+591">
+      <option value="Bosnia and Herzegovina" data-code="+387">
+      <option value="Botswana" data-code="+267">
+      <option value="Brazil" data-code="+55">
+      <option value="Brunei" data-code="+673">
+      <option value="Bulgaria" data-code="+359">
+      <option value="Burkina Faso" data-code="+226">
+      <option value="Burundi" data-code="+257">
+      <option value="Cambodia" data-code="+855">
+      <option value="Cameroon" data-code="+237">
+      <option value="Canada" data-code="+1">
+      <option value="Cape Verde" data-code="+238">
+      <option value="Central African Republic" data-code="+236">
+      <option value="Chad" data-code="+235">
+      <option value="Chile" data-code="+56">
+      <option value="China" data-code="+86">
+      <option value="Colombia" data-code="+57">
+      <option value="Comoros" data-code="+269">
+      <option value="Congo (Brazzaville)" data-code="+242">
+      <option value="Congo (Kinshasa)" data-code="+243">
+      <option value="Costa Rica" data-code="+506">
+      <option value="Croatia" data-code="+385">
+      <option value="Cuba" data-code="+53">
+      <option value="Cyprus" data-code="+357">
+      <option value="Czech Republic" data-code="+420">
+      <option value="Denmark" data-code="+45">
+      <option value="Djibouti" data-code="+253">
+      <option value="Dominica" data-code="+1-767">
+      <option value="Dominican Republic" data-code="+1-809">
+      <option value="Ecuador" data-code="+593">
+      <option value="Egypt" data-code="+20">
+      <option value="El Salvador" data-code="+503">
+      <option value="Equatorial Guinea" data-code="+240">
+      <option value="Eritrea" data-code="+291">
+      <option value="Estonia" data-code="+372">
+      <option value="Eswatini" data-code="+268">
+      <option value="Ethiopia" data-code="+251">
+      <option value="Fiji" data-code="+679">
+      <option value="Finland" data-code="+358">
+      <option value="France" data-code="+33">
+      <option value="Gabon" data-code="+241">
+      <option value="Gambia" data-code="+220">
+      <option value="Georgia" data-code="+995">
+      <option value="Germany" data-code="+49">
+      <option value="Ghana" data-code="+233">
+      <option value="Greece" data-code="+30">
+      <option value="Grenada" data-code="+1-473">
+      <option value="Guatemala" data-code="+502">
+      <option value="Guinea" data-code="+224">
+      <option value="Guinea-Bissau" data-code="+245">
+      <option value="Guyana" data-code="+592">
+      <option value="Haiti" data-code="+509">
+      <option value="Honduras" data-code="+504">
+      <option value="Hungary" data-code="+36">
+      <option value="Iceland" data-code="+354">
+      <option value="India" data-code="+91">
+      <option value="Indonesia" data-code="+62">
+      <option value="Iran" data-code="+98">
+      <option value="Iraq" data-code="+964">
+      <option value="Ireland" data-code="+353">
+      <option value="Israel" data-code="+972">
+      <option value="Italy" data-code="+39">
+      <option value="Jamaica" data-code="+1-876">
+      <option value="Japan" data-code="+81">
+      <option value="Jordan" data-code="+962">
+      <option value="Kazakhstan" data-code="+7">
+      <option value="Kenya" data-code="+254">
+      <option value="Kiribati" data-code="+686">
+      <option value="Kuwait" data-code="+965">
+      <option value="Kyrgyzstan" data-code="+996">
+      <option value="Laos" data-code="+856">
+      <option value="Latvia" data-code="+371">
+      <option value="Lebanon" data-code="+961">
+      <option value="Lesotho" data-code="+266">
+      <option value="Liberia" data-code="+231">
+      <option value="Libya" data-code="+218">
+      <option value="Liechtenstein" data-code="+423">
+      <option value="Lithuania" data-code="+370">
+      <option value="Luxembourg" data-code="+352">
+      <option value="Madagascar" data-code="+261">
+      <option value="Malawi" data-code="+265">
+      <option value="Malaysia" data-code="+60">
+      <option value="Maldives" data-code="+960">
+          <option value="Mali" data-code="+223">
+      <option value="Malta" data-code="+356">
+      <option value="Marshall Islands" data-code="+692">
+      <option value="Mauritania" data-code="+222">
+      <option value="Mauritius" data-code="+230">
+      <option value="Mexico" data-code="+52">
+      <option value="Micronesia" data-code="+691">
+      <option value="Moldova" data-code="+373">
+      <option value="Monaco" data-code="+377">
+      <option value="Mongolia" data-code="+976">
+      <option value="Montenegro" data-code="+382">
+      <option value="Morocco" data-code="+212">
+      <option value="Mozambique" data-code="+258">
+      <option value="Myanmar" data-code="+95">
+      <option value="Namibia" data-code="+264">
+      <option value="Nauru" data-code="+674">
+      <option value="Nepal" data-code="+977">
+      <option value="Netherlands" data-code="+31">
+      <option value="New Zealand" data-code="+64">
+      <option value="Nicaragua" data-code="+505">
+      <option value="Niger" data-code="+227">
+      <option value="Nigeria" data-code="+234">
+      <option value="North Macedonia" data-code="+389">
+      <option value="Norway" data-code="+47">
+      <option value="Oman" data-code="+968">
+      <option value="Pakistan" data-code="+92">
+      <option value="Palau" data-code="+680">
+      <option value="Panama" data-code="+507">
+      <option value="Papua New Guinea" data-code="+675">
+      <option value="Paraguay" data-code="+595">
+      <option value="Peru" data-code="+51">
+      <option value="Philippines" data-code="+63">
+      <option value="Poland" data-code="+48">
+      <option value="Portugal" data-code="+351">
+      <option value="Qatar" data-code="+974">
+      <option value="Romania" data-code="+40">
+      <option value="Russia" data-code="+7">
+      <option value="Rwanda" data-code="+250">
+      <option value="Saint Kitts and Nevis" data-code="+1-869">
+      <option value="Saint Lucia" data-code="+1-758">
+      <option value="Saint Vincent and the Grenadines" data-code="+1-784">
+      <option value="Samoa" data-code="+685">
+      <option value="San Marino" data-code="+378">
+      <option value="Sao Tome and Principe" data-code="+239">
+      <option value="Saudi Arabia" data-code="+966">
+      <option value="Senegal" data-code="+221">
+      <option value="Serbia" data-code="+381">
+      <option value="Seychelles" data-code="+248">
+      <option value="Sierra Leone" data-code="+232">
+      <option value="Singapore" data-code="+65">
+      <option value="Slovakia" data-code="+421">
+      <option value="Slovenia" data-code="+386">
+      <option value="Solomon Islands" data-code="+677">
+      <option value="Somalia" data-code="+252">
+      <option value="South Africa" data-code="+27">
+      <option value="South Sudan" data-code="+211">
+      <option value="Spain" data-code="+34">
+      <option value="Sri Lanka" data-code="+94">
+      <option value="Sudan" data-code="+249">
+      <option value="Suriname" data-code="+597">
+      <option value="Sweden" data-code="+46">
+      <option value="Switzerland" data-code="+41">
+      <option value="Syria" data-code="+963">
+      <option value="Taiwan" data-code="+886">
+      <option value="Tajikistan" data-code="+992">
+      <option value="Tanzania" data-code="+255">
+      <option value="Thailand" data-code="+66">
+      <option value="Togo" data-code="+228">
+      <option value="Tonga" data-code="+676">
+      <option value="Trinidad and Tobago" data-code="+1-868">
+      <option value="Tunisia" data-code="+216">
+      <option value="Turkey" data-code="+90">
+      <option value="Turkmenistan" data-code="+993">
+      <option value="Tuvalu" data-code="+688">
+      <option value="Uganda" data-code="+256">
+      <option value="Ukraine" data-code="+380">
+      <option value="United Arab Emirates" data-code="+971">
+      <option value="United Kingdom" data-code="+44">
+      <option value="United States" data-code="+1">
+      <option value="Uruguay" data-code="+598">
+      <option value="Uzbekistan" data-code="+998">
+      <option value="Vanuatu" data-code="+678">
+      <option value="Vatican City" data-code="+379">
+      <option value="Venezuela" data-code="+58">
+      <option value="Vietnam" data-code="+84">
+      <option value="Yemen" data-code="+967">
+      <option value="Zambia" data-code="+260">
+      <option value="Zimbabwe" data-code="+263">
+    </datalist>
+
+    <label for="phone">Phone Number</label>
+    <div class="phone-group">
+      <input type="text" id="country-code" name="Country Code" placeholder="+212" pattern="^\+\d{1,4}$" title="Enter country code like +212" required>
+      <input type="tel" id="phone" name="Phone Number" placeholder="Phone number" required>
+    </div>
+
+    <label for="tour">Tour Type</label>
+    <select id="tour" name="Tour Type" required>
+      <option value="">Select tour</option>
+      <option value="A Journey to Kasbah Ait Arbi: Where History Meets Nature">A Journey to Kasbah Ait Arbi: Where History Meets Nature</option>
+      <option value="Dades Gorges Tissadrine">Dades Gorges Tissadrine</option>
+      <option value="Monkey Fingers in Dades Valley">Monkey Fingers in Dades Valley</option>
+      <option value="Explore the Magic of Dades Valley and the Iconic Monkey Fingers Rocks">Explore the Magic of Dades Valley and the Iconic Monkey Fingers Rocks</option>
+    </select>
+
+    <label for="date">Tour Date</label>
+    <input type="date" id="date" name="Tour Date" required>
+
+    <label for="people">Number of People</label>
+    <input type="number" id="people" name="Number of People" min="1" max="20" required>
+
+    <label for="message">Additional Notes</label>
+    <textarea id="message" name="Additional Notes" rows="3" placeholder="Enter any additional details"></textarea>
+
+    <input type="hidden" name="_next" value="thank-you.html">
+
+    <button type="submit">Submit Booking</button>
+    <button type="button" onclick="window.location.href='index.html'" style="background-color:#004d40;">Back to Home</button>
+  </form>
+
+  <script>
+    const countryInput = document.getElementById('country');
+    const countryCodeInput = document.getElementById('country-code');
+    const datalist = document.getElementById('countries');
+
+    // عند اختيار الدولة يملأ رمز الدولة تلقائيًا
+    countryInput.addEventListener('input', function() {
+      const val = this.value;
+      const option = Array.from(datalist.options).find(opt => opt.value.toLowerCase() === val.toLowerCase());
+      if(option) {
+        const code = option.getAttribute('data-code');
+        countryCodeInput.value = code ? code : '';
+      } else {
+        countryCodeInput.value = '';
+      }
+    });
+  </script>
+</body>
+</html>
